@@ -1,0 +1,28 @@
+title: Mhiri Strategies
+description: Financing advisory connecting Zimbabwe real estate developers with offshore lenders.
+url: https://mhiristrategies.com
+author: Mhiri Strategies
+
+# Post web addresses look like mhiristrategies.com/insights/2026/12/01/post-name/
+permalink: /insights/:year/:month/:day/:title/
+
+timezone: Africa/Harare
+
+plugins:
+  - jekyll-feed      # creates /feed.xml so an email tool (Beehiiv, Substack) can send new posts automatically
+  - jekyll-seo-tag   # adds titles and link previews for LinkedIn and WhatsApp shares
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - _templates
+  - POSTING-GUIDE.md

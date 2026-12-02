@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% assign kind = page.type | default: "insight" | downcase %}
+{% if kind == "brief" %}{% assign label = "Market Brief" %}{% else %}{% assign label = "Insight" %}{% endif %}
+
+<section class="post-head">
+  <div class="narrow">
+    <p class="eyebrow">{{ label }} · {{ page.date | date: "%B %-d, %Y" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="summary">{{ page.summary }}</p>{% endif %}
+    <p class="byline">By {{ page.author | default: site.author }}</p>
+  </div>
+</section>
+
+<article class="post-body">
+  <div class="narrow">
+    {{ content }}
+
+    <div class="post-cta">
+      <p>Have a Zimbabwe project that needs offshore financing?</p>
+      <a href="/#submit" class="btn">Submit a deal</a>
+    </div>
+    <a class="back" href="/insights/">&larr; All insights</a>
+  </div>
+</article>

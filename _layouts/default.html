@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/insights.css' | relative_url }}">
+  <link rel="icon" href="{{ '/images/logo.png' | relative_url }}">
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap" aria-label="Main">
+      <a href="/" aria-label="Mhiri Strategies home"><img src="{{ '/images/logo.png' | relative_url }}" alt="Mhiri Strategies"></a>
+      <div class="nav-links">
+        <a href="/#solutions">Financing solutions</a>
+        <a href="/#process">How it works</a>
+        <a href="/#criteria">What we look for</a>
+        <a href="/insights/" class="active">Insights</a>
+        <a href="/#team">Team</a>
+        <a href="/#submit" class="btn">Submit a deal</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="wordmark"><b>MHIRI</b><span>STRATEGIES</span></span>
+      <p>Mhiri Strategies is a financing advisor, not a lender. All financing is subject to lender due diligence, credit approval and final documentation. Nothing on this site is an offer of credit, an offer of securities, or investment advice. Insights and briefs are general market commentary. Linked articles belong to their publishers.</p>
+      <p style="color:#FFFFFF;font-weight:600">Lenders: <a href="mailto:simbarashe.maketa@mhiristrategies.com">contact us about deal flow</a>.</p>
+      <p>© {{ site.time | date: '%Y' }} Mhiri Strategies. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
