@@ -249,30 +249,51 @@ input,select,textarea,button{font:inherit}
 <p style="margin: 8px 0 0; color: #DED5C8; font-size: 16px">Prefer to talk first? <a href="mailto:simbarashe.maketa@mhiristrategies.com" style="color: #F4A26B">simbarashe.maketa@mhiristrategies.com</a></p>
 </div>
 <form id="deal-form" style="flex: 1 1 520px; background: #FFFFFF; color: #1F2228; padding: 32px; display: flex; flex-wrap: wrap; gap: 20px">
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Full name<input type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Email<input type="email" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Property type<select style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Residential estate</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Other</option></select></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Location<input type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Loan amount needed (US$)<input type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Project stage<select style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Land acquired, pre-construction</option><option>Under construction</option><option>Completed and leasing</option><option>Stabilized</option></select></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Title type<select style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Title deed</option><option>Cession / agreement of sale</option><option>Leasehold</option><option>Not sure</option></select></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">When do you need funding?<input type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
-<label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Brief description of the project<textarea rows="4" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400; resize: vertical"></textarea></label>
-<button type="submit" style="background: #F4A26B; color: #2B303B; border: 0; border-radius: 2px; padding: 16px 30px; font-weight: 700; font-size: 17px; cursor: pointer; min-height: 48px">Submit for review</button>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Full name<input name="name" required type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Email<input name="email" required type="email" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Property type<select name="property_type" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Residential estate</option><option>Retail</option><option>Office</option><option>Industrial</option><option>Mixed-use</option><option>Hospitality</option><option>Other</option></select></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Location<input name="location" type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Loan amount needed (US$)<input name="loan_amount_usd" type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Project stage<select name="project_stage" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Land acquired, pre-construction</option><option>Under construction</option><option>Completed and leasing</option><option>Stabilized</option></select></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Title type<select name="title_type" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"><option>Title deed</option><option>Cession / agreement of sale</option><option>Leasehold</option><option>Not sure</option></select></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">When do you need funding?<input name="funding_timing" type="text" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400"></label>
+<label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 600">Brief description of the project<textarea name="description" rows="4" style="padding: 12px; border: 1px solid #8E877C; border-radius: 2px; background: #FFFFFF; font-weight: 400; resize: vertical"></textarea></label>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+<input type="hidden" name="_subject" value="New deal submission: mhiristrategies.com">
+<div style="flex: 1 1 100%; display: flex; align-items: center; gap: 20px; flex-wrap: wrap"><button type="submit" style="background: #F4A26B; color: #2B303B; border: 0; border-radius: 2px; padding: 16px 30px; font-weight: 700; font-size: 17px; cursor: pointer; min-height: 48px">Submit for review</button>
+<p id="deal-form-status" role="status" style="margin: 0; font-size: 15px"></p></div>
 </form>
 </div>
 </section>
 <script>
+// Paste your Formspree form ID here (the part after /f/ in your endpoint, e.g. "xkgwabcd").
+// While it is empty, the form falls back to opening the visitor's email app.
+var FORMSPREE_ID = 'xeakaogv';
 document.getElementById('deal-form').addEventListener('submit', function (e) {
   e.preventDefault();
-  var lines = [];
-  this.querySelectorAll('label').forEach(function (l) {
-    var f = l.querySelector('input,select,textarea');
-    var name = l.firstChild.textContent.trim();
-    lines.push(name + ': ' + (f.value || '').trim());
-  });
-  var body = lines.join('\n');
-  window.location.href = 'mailto:simbarashe.maketa@mhiristrategies.com?subject=' + encodeURIComponent('Deal submission') + '&body=' + encodeURIComponent(body);
+  var form = this, status = document.getElementById('deal-form-status'), btn = form.querySelector('button[type=submit]');
+  if (!FORMSPREE_ID) {
+    var lines = [];
+    form.querySelectorAll('label').forEach(function (l) {
+      var f = l.querySelector('input,select,textarea');
+      lines.push(l.firstChild.textContent.trim() + ': ' + (f.value || '').trim());
+    });
+    window.location.href = 'mailto:simbarashe.maketa@mhiristrategies.com?subject=' + encodeURIComponent('Deal submission') + '&body=' + encodeURIComponent(lines.join('\n'));
+    return;
+  }
+  btn.disabled = true; btn.textContent = 'Sending...'; status.textContent = ''; status.style.color = '#1F2228';
+  fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+    .then(function (r) {
+      if (!r.ok) throw new Error();
+      form.reset();
+      status.style.color = '#2E6B3F';
+      status.textContent = 'Thank you. Your deal is with us and we will be in touch.';
+    })
+    .catch(function () {
+      status.style.color = '#A33A2B';
+      status.innerHTML = 'Something went wrong. Please email <a href="mailto:simbarashe.maketa@mhiristrategies.com">simbarashe.maketa@mhiristrategies.com</a> instead.';
+    })
+    .then(function () { btn.disabled = false; btn.textContent = 'Submit for review'; });
 });
 </script>
 
